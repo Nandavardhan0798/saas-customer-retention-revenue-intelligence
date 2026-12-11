@@ -79,8 +79,6 @@ The analysis uses a single invoice-level table named `invoices`.
 - Invoice statuses include `paid`, `open`, and `void`.
 - The dataset contains invoice-level billing information rather than complete customer lifecycle records.
 
-For additional information, see [Dataset Schema](dataset_schema.md).
-
 ## Project Structure
 
 ```text
